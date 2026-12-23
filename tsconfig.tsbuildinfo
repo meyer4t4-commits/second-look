@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/data/scenarios.ts","./src/services/frameRenderer.ts","./src/services/recheckApi.ts","./src/services/secondLook.test.ts","./src/types/secondLook.ts","./server/detectorStub.ts","./server/index.ts","./server/nebiusClient.ts"],"version":"5.7.3"}
